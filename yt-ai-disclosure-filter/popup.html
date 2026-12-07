@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube AI Disclosure Filter</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>AI Disclosure Filter</h1>
+        <p class="subtitle">Official YouTube AI labels</p>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="card">
+      <label class="field-label" for="modeSelect">Filter Action</label>
+      <select id="modeSelect">
+        <option value="hide">Hide videos completely</option>
+        <option value="fade">Fade &amp; blur thumbnails</option>
+      </select>
+    </section>
+
+    <section class="card">
+      <div class="field-label">Active Surfaces</div>
+      <label class="checkbox-row">
+        <input type="checkbox" id="surfHome" />
+        <span>Home &amp; Subscriptions</span>
+      </label>
+      <label class="checkbox-row">
+        <input type="checkbox" id="surfSearch" />
+        <span>Search Results</span>
+      </label>
+      <label class="checkbox-row">
+        <input type="checkbox" id="surfSidebar" />
+        <span>Watch Page Sidebar</span>
+      </label>
+      <label class="checkbox-row">
+        <input type="checkbox" id="surfShorts" />
+        <span>Shorts</span>
+      </label>
+    </section>
+
+    <footer class="footer">
+      <span class="stats">Filtered: <strong id="hiddenCount">0</strong></span>
+      <button id="clearCacheBtn" type="button">Clear Cache</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

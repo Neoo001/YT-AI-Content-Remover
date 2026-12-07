@@ -1,0 +1,32 @@
+.yt-ai-filter-hidden {
+  display: none !important;
+}
+
+.yt-ai-filter-faded {
+  opacity: 0.28 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.yt-ai-filter-faded:hover {
+  opacity: 0.85 !important;
+}
+
+.yt-ai-filter-faded img,
+.yt-ai-filter-faded yt-image {
+  filter: blur(10px) grayscale(60%) !important;
+}
+
+.yt-ai-filter-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 999;
+  background: rgba(180, 0, 0, 0.9);
+  color: #ffffff;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 7px;
+  border-radius: 4px;
+  pointer-events: none;
+}
